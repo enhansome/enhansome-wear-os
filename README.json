@@ -424,7 +424,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:01:28.808Z",
+    "last_updated": "2026-12-02T13:13:44.037Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome Wear OS stuff",
@@ -433,7 +433,7 @@
       "language": null,
       "license": "CC-BY-4.0",
       "last_commit": "2026-11-28T16:33:06Z",
-      "open_issues": 2,
+      "open_issues": 3,
       "owner": "WearOSCommunity",
       "repo": "awesome-wear-os",
       "stars": 87,
