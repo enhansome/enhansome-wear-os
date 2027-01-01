@@ -73,11 +73,11 @@
                 "id": 197253270,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-08-30T17:52:19Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-20T06:38:12Z",
+                "open_issues": 2,
                 "owner": "SimpleAppProjects",
                 "repo": "SimpleWear",
-                "stars": 200,
+                "stars": 204,
                 "topics": [
                   "android",
                   "wearos"
@@ -111,7 +111,7 @@
                         "open_issues": 3,
                         "owner": "Turtlepaw",
                         "repo": "dnd-bedtime-sync",
-                        "stars": 75,
+                        "stars": 73,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T00:04:32.882Z"
@@ -128,7 +128,7 @@
                     "open_issues": 9,
                     "owner": "Silleellie",
                     "repo": "dnd-bedtime-sync",
-                    "stars": 81,
+                    "stars": 80,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:04:32.882Z"
@@ -145,7 +145,7 @@
                 "open_issues": 11,
                 "owner": "rhaeus",
                 "repo": "dnd-sync",
-                "stars": 161,
+                "stars": 163,
                 "topics": [
                   "android",
                   "do-not-disturb",
@@ -172,7 +172,7 @@
                 "open_issues": 0,
                 "owner": "jagadeesh-k-2802",
                 "repo": "password-manager-compose",
-                "stars": 12,
+                "stars": 11,
                 "topics": [
                   "android",
                   "coroutines",
@@ -211,6 +211,37 @@
                 ]
               },
               "first_seen": "2026-08-29T00:04:32.882Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Wear for AnkiDroid",
+              "description": "Review AnkiDroid flashcards from your wrist, with grades written back to AnkiDroid. Unofficial companion app. (source code)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Unofficial Wear OS companion for AnkiDroid, with offline review and write-back",
+                "homepage": null,
+                "id": 1291987972,
+                "language": "Kotlin",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-12-31T07:29:16Z",
+                "open_issues": 15,
+                "owner": "nikosavola",
+                "repo": "Wear-for-AnkiDroid",
+                "stars": 4,
+                "topics": [
+                  "android",
+                  "ankidroid",
+                  "flashcards",
+                  "jetpack-compose",
+                  "kotlin",
+                  "rust",
+                  "spaced-repetition",
+                  "wear-os",
+                  "wearos"
+                ]
+              },
+              "first_seen": "2027-01-01T21:48:14.741Z"
             },
             {
               "node_type": "item",
@@ -271,8 +302,8 @@
                 "id": 82603731,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-08-28T23:56:06Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-27T22:46:53Z",
+                "open_issues": 0,
                 "owner": "SimpleAppProjects",
                 "repo": "SimpleWeather-Android",
                 "stars": 55,
@@ -337,7 +368,7 @@
                 "open_issues": 1,
                 "owner": "Turtlepaw",
                 "repo": "clockwork",
-                "stars": 14,
+                "stars": 15,
                 "topics": [
                   "watch",
                   "watch-face",
@@ -350,6 +381,40 @@
                 ]
               },
               "first_seen": "2026-08-29T00:04:32.882Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Wear OS Watch Builder",
+              "description": "Claude Code skill that writes, validates, builds and sideloads Watch Face Format faces and small apps over Wi-Fi, using only Google's command-line tools (no Android Studio or Gradle).",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Claude skill: describe a Wear OS watch face or small app in plain words, and Claude designs, builds and installs it on your watch over Wi-Fi. No Android Studio, no Gradle.",
+                "homepage": "https://github.com/ibennani/wear-os-watch-builder#readme",
+                "id": 1476111113,
+                "language": "Shell",
+                "license": "MIT",
+                "last_commit": "2026-12-27T18:47:43Z",
+                "open_issues": 4,
+                "owner": "ibennani",
+                "repo": "wear-os-watch-builder",
+                "stars": 6,
+                "topics": [
+                  "adb",
+                  "android",
+                  "claude",
+                  "claude-code",
+                  "claude-code-plugin",
+                  "claude-skill",
+                  "galaxy-watch",
+                  "smartwatch",
+                  "watch-face",
+                  "watch-face-format",
+                  "wear-os",
+                  "wff"
+                ]
+              },
+              "first_seen": "2027-01-01T21:48:14.741Z"
             },
             {
               "node_type": "item",
@@ -424,25 +489,25 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T13:13:44.037Z",
+    "last_updated": "2027-01-01T21:48:14.741Z",
     "original_repository_info": {
       "archived": false,
-      "description": "List of awesome Wear OS stuff",
+      "description": "List of awesome Wear OS apps, tools, and resources",
       "homepage": null,
       "id": 767233551,
       "language": null,
       "license": "CC-BY-4.0",
-      "last_commit": "2026-11-28T16:33:06Z",
-      "open_issues": 3,
+      "last_commit": "2026-12-26T17:15:40Z",
+      "open_issues": 7,
       "owner": "WearOSCommunity",
       "repo": "awesome-wear-os",
-      "stars": 87,
+      "stars": 95,
       "topics": [
         "awesome",
         "awesome-list"
       ]
     },
-    "original_repository_sha": "b508dc107a83e9be6237e7cd2abef81ba8daa8db",
+    "original_repository_sha": "9efb7b8f2becee7f94f1dd860bfabf2c9fa92231",
     "enhanced_repository": "enhansome/enhansome-wear-os",
     "enhanced_repository_description": null,
     "title": "Awesome Wear OS with stars"
